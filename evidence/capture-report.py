@@ -18,7 +18,7 @@ ink='#173640'
 def line(x,y,s,size=13,font='Helvetica',color=ink):
     pdf.setFillColor(HexColor(color));pdf.setFont(font,size);pdf.drawString(x,y,s)
 def start(title):
-    line(40,H-35,'CHARUSAT  /  CSPIT                                      ITUE301  /  SET A',10,'Helvetica-Bold','#16756b')
+    line(40,H-35,'CHARUSAT  /  DEPSTAR                                      ITUE301  /  SET A',10,'Helvetica-Bold','#16756b')
     line(40,H-82,title,27,'Helvetica-Bold')
     line(40,22,'Mahavir Makwana  /  24DCE065',9)
     line(W-80,22,str(pdf.getPageNumber()),10)
