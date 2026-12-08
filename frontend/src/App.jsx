@@ -4,7 +4,7 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import LoginPage from "./pages/LoginPage";
 import BookParcelPage from "./pages/BookParcelPage";
 import MyParcelsPage from "./pages/MyParcelsPage";
-import AgentPanel from "./pages/AgentPanel";
+const AgentPanel = React.lazy(() => import("./pages/AgentPanel"));
 
 export default function App() {
   return <Routes>
