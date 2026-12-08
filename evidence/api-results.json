@@ -1,0 +1,103 @@
+{
+  "timeUTC": "2026-12-08T08:15:05.557Z",
+  "passed": [
+    "Registration 201, normalized email, public role fixed to customer",
+    "Duplicate registration returns 409",
+    "Correct login returns customer and token",
+    "JWT contains identity, customer role and a one-hour expiry",
+    "Invalid credentials return 401",
+    "Missing token returns 401",
+    "Invalid token returns 401",
+    "Customer barred from hub administration (403)",
+    "Invalid weightKg (0) yields structured 400",
+    "Invalid weightKg (31) yields structured 400",
+    "Invalid weightKg (\"2\") yields structured 400",
+    "Invalid destinationCity (\" \") yields structured 400",
+    "Invalid serviceType (\"air\") yields structured 400",
+    "Invalid originHubId (\"bad-id\") yields structured 400",
+    "Closed hub rejected (400)",
+    "Missing hub rejected (400)",
+    "2 kg express costs 135 and returns 201",
+    "Server assigns owner, booked status and tracking ID",
+    "Booking response received before two-second notification",
+    "My parcels contain only own documents",
+    "Populated origin hub includes name and city",
+    "Newest first and independent tracking IDs",
+    "Non-owner cannot cancel (403)",
+    "Owner cancels booked parcel",
+    "Repeated cancellation returns 400",
+    "Cancelled parcel cannot progress",
+    "Customer barred from parcel status route",
+    "Agent cannot book parcels",
+    "Skipped status rejected",
+    "Concurrent next-step requests allow one update",
+    "Cancellation blocked in transit",
+    "Next step works with tracking ID",
+    "Backward status rejected",
+    "Agent completes delivery",
+    "Delivered parcel cannot progress",
+    "Bad ObjectId returns 400",
+    "Missing parcel returns 404",
+    "Unknown API route returns 404",
+    "Trial 1 invalidates and returns MISS then HIT with updated hub",
+    "Trial 2 invalidates and returns MISS then HIT with updated hub",
+    "Trial 3 invalidates and returns MISS then HIT with updated hub",
+    "Actual server log orders POST 201 before notification completion",
+    "No tested response exposed password fields or bcrypt hashes"
+  ],
+  "booking": {
+    "status": 201,
+    "ms": 48.345,
+    "body": {
+      "success": true,
+      "data": {
+        "trackingId": "SPFEBFD8D4A58D4A0A",
+        "customerId": "6b17bc860f3f34cc11f2b8b2",
+        "originHubId": "6b17bc82010cd100029d1e0c",
+        "destinationCity": "Rajkot",
+        "weightKg": 2,
+        "serviceType": "express",
+        "charge": 135,
+        "status": "booked",
+        "_id": "6b17bc870f3f34cc11f2b8bf",
+        "createdAt": "2026-12-08T08:15:03.484Z",
+        "updatedAt": "2026-12-08T08:15:03.484Z",
+        "__v": 0
+      }
+    }
+  },
+  "duplicate": {
+    "status": 409,
+    "body": {
+      "success": false,
+      "message": "A record with these details already exists."
+    }
+  },
+  "cache": [
+    {
+      "trial": 1,
+      "missMs": 6.989,
+      "hitMs": 3.223,
+      "missHeader": "MISS",
+      "hitHeader": "HIT"
+    },
+    {
+      "trial": 2,
+      "missMs": 7.728,
+      "hitMs": 2.549,
+      "missHeader": "MISS",
+      "hitHeader": "HIT"
+    },
+    {
+      "trial": 3,
+      "missMs": 13.59,
+      "hitMs": 10.478,
+      "missHeader": "MISS",
+      "hitHeader": "HIT"
+    }
+  ],
+  "average": {
+    "missMs": 9.436,
+    "hitMs": 5.417
+  }
+}

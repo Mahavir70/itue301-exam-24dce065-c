@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "Unauthenticated protected route redirects to sign in",
+    "Public registration, password visibility and empty dashboard",
+    "Customer login and agent-only route redirect",
+    "Session survives refresh",
+    "Operational hub selection, live charge and server booking confirmation",
+    "Filtering and cancellation update cards without another list request",
+    "Mobile dashboard fits a 390 px viewport",
+    "Logout clears browser session",
+    "Production agent chunk absent from customer session, requested on entering /agent over emulated Slow 3G",
+    "Agent updates a shipment and toggles then restores a hub",
+    "No uncaught browser exceptions during tested flows"
+  ],
+  "viewportDesktop": "1380 x 890",
+  "viewportMobile": "390 x 844"
+}

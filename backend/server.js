@@ -27,7 +27,11 @@ try {
   await connectDB();
   await Promise.all([Customer.init(), Parcel.init()]);
   registerNotificationListener();
-  app.listen(port, () => console.log(`MongoDB connected. SwiftParcel API listening on port ${port}.`));
+  const server = app.listen(port, () => {
+    const actualPort = server.address().port;
+    console.log(`MongoDB connected. SwiftParcel API listening on port ${actualPort}.`);
+    process.send?.({ port: actualPort });
+  });
 } catch (error) {
   console.error("Server startup failed:", error.name);
   process.exitCode = 1;

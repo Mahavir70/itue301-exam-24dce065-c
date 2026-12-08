@@ -1,0 +1,14 @@
+{
+  "profile": {
+    "latencyMs": 2000,
+    "downloadBytesPerSecond": 50000,
+    "uploadBytesPerSecond": 50000
+  },
+  "beforeAgent": [
+    "http://localhost:4173/assets/index-ayVuZzHQ.js"
+  ],
+  "onAgentNavigation": [
+    "http://localhost:4173/assets/AgentPanel-F3MVA38u.js"
+  ],
+  "chunk": "http://localhost:4173/assets/AgentPanel-F3MVA38u.js"
+}
